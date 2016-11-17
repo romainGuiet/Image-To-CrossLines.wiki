@@ -1,6 +1,6 @@
 Welcome to the Image-To-CrossLines wiki!
 
-You will find some here a [ImageJ macro](https://github.com/romainGuiet/Image-To-CrossLines/blob/master/Macro_imageToCrossLines.ijm) to convert an image in crosslines making a "relief effect"
+You will find some here a [ImageJ macro](https://github.com/romainGuiet/Image-To-CrossLines/blob/master/Macro_imageToCrossLines.ijm) to convert an image into a crosslines iamge ( making a "relief effect") output as svg.
 
 To use it you can download the ImageJ distribution [Fiji](https://fiji.sc/#download)
 
